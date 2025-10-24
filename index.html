@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Orientações Monitores - SNCT 2025</title>
+    
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <!-- Configuração de Estilo e Cores do Tema -->
+    <style>
+        /* Importa a fonte Inter */
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap');
+
+        /* Definição das cores do evento como variáveis CSS */
+        :root {
+            --snct-yellow: #fecb00;
+            --snct-pink: #e30089;
+            --snct-blue-dark: #00508c;
+            --snct-blue-light: #8cd9eb;
+            --snct-green: #2e8540;
+        }
+
+        /* Aplicando a fonte base */
+        body {
+            font-family: 'Inter', sans-serif;
+            
+            /* --- EDIÇÃO: Imagem de fundo como marca d'água --- */
+            background-image: url('Mote-Aberto.png');
+            background-attachment: fixed;
+            background-position: top center;
+            background-size: cover;
+            background-repeat: no-repeat;
+            position: relative; /* Necessário para o z-index do overlay */
+            z-index: 0;
+            /* --- FIM DA EDIÇÃO --- */
+        }
+
+        /* --- NOVO: Overlay para escurecer o fundo e melhorar legibilidade --- */
+        body::before {
+            content: "";
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100vw;
+            height: 100vh;
+            /* Overlay preto com 15% de opacidade */
+            background-color: rgba(0, 0, 0, 0.15); 
+            z-index: -1; /* Coloca o overlay atrás de todo o conteúdo */
+        }
+        /* --- FIM DO NOVO --- */
+
+        /* Classes customizadas para os cabeçalhos das seções */
+        .header-visitas {
+            background-color: var(--snct-pink);
+        }
+        .header-oficinas {
+            background-color: var(--snct-green);
+        }
+        .header-dicas {
+            background-color: var(--snct-yellow);
+        }
+        
+        /* Cor de destaque para texto */
+        .text-destaque {
+            color: var(--snct-blue-dark);
+        }
+    </style>
+</head>
+<body class="antialiased">
+
+    <!-- Cabeçalho com Imagem do Evento -->
+    <header>
+        <!-- Título Principal -->
+        <div class="py-8 px-4" style="background-color: var(--snct-blue-dark);">
+            <h1 class="text-3xl md:text-5xl font-extrabold text-white text-center">
+                Manual do Monitor
+            </h1>
+            <p class="text-xl md:text-2xl text-center text-gray-200 mt-2">IFSC Câmpus Canoinhas - SNCT 2025</p>
+        </div>
+    </header>
+
+    <!-- Conteúdo Principal -->
+    <main class="max-w-5xl mx-auto p-4 md:p-8">
+
+        <!-- Introdução (com fundo para legibilidade) -->
+        <div class="bg-white/95 backdrop-blur-sm rounded-lg shadow-xl p-6 mb-12">
+            <p class="text-center text-lg text-gray-800">
+                Seja bem-vindo, monitor! Seu papel é fundamental para o sucesso do nosso evento. Este guia contém todas as orientações para suas atividades.
+            </p>
+        </div>
+
+        <!-- Seção 1: Visitas Guiadas -->
+        <!-- EDIÇÃO: Adicionado bg-white/95 e backdrop-blur-sm -->
+        <section class="bg-white/95 backdrop-blur-sm rounded-lg shadow-xl mb-12 overflow-hidden">
+            <!-- Cabeçalho da Seção -->
+            <div class="header-visitas p-6">
+                <h2 class="text-3xl font-bold text-white">Orientações para Visitas Guiadas</h2>
+            </div>
+            
+            <!-- Objetivo -->
+            <div class="p-6 border-b border-gray-200">
+                <p class="text-lg italic text-gray-700">
+                    <strong>Objetivo:</strong> Receber bem os visitantes (alunos de outras escolas), apresentar o câmpus e o evento, e conduzir visitas guiadas aos laboratórios e demais espaços.
+                </p>
+            </div>
+
+            <!-- Etapas -->
+            <div class="divide-y divide-gray-200">
+                <!-- Etapa 1: Preparação -->
+                <div class="p-6">
+                    <h3 class="text-2xl font-semibold text-destaque mb-3">1. Preparação (Antes da Chegada)</h3>
+                    <ul class="list-disc list-inside space-y-2 text-gray-800">
+                        <li>Certifique-se de conhecer o <strong>roteiro completo</strong> da visita e os locais a serem percorridos.</li>
+                        <li>Tenha em mãos: crachá de identificação, listas de presença, canetas e materiais de apoio.</li>
+                        <li>Verifique se os laboratórios e espaços estão organizados e seguros para receber os visitantes.</li>
+                    </ul>
+                </div>
+
+                <!-- Etapa 2: Recepção no Auditório -->
+                <div class="p-6">
+                    <h3 class="text-2xl font-semibold text-destaque mb-3">2. Recepção no Auditório</h3>
+                    <ul class="list-disc list-inside space-y-2 text-gray-800">
+                        <li>Receba os visitantes com simpatia, cumprimentando professores e alunos.</li>
+                        <li>Explique brevemente a dinâmica do dia.</li>
+                        <li>Enfatize os pontos principais: <strong>segurança</strong>, <strong>respeito aos laboratórios</strong> e <strong>cumprimento do horário</strong>.</li>
+                    </ul>
+                </div>
+
+                <!-- Etapa 3: Apresentação Coletiva -->
+                <div class="p-6">
+                    <h3 class="text-2xl font-semibold text-destaque mb-3">3. Apresentação Coletiva</h3>
+                    <ul class="list-disc list-inside space-y-2 text-gray-800">
+                        <li>Acompanhe o servidor ou coordenador que fará a apresentação geral.</li>
+                        <li>Apresente o IFSC câmpus Canoinhas (histórico, cursos, infraestrutura).</li>
+                        <li>Explique o propósito da SNCT e a importância da participação de todos.</li>
+                        <li>Reforce as normas de comportamento e segurança.</li>
+                    </ul>
+                </div>
+
+                <!-- Etapa 4: Divisão em Grupos -->
+                <div class="p-6">
+                    <h3 class="text-2xl font-semibold text-destaque mb-3">4. Divisão em Grupos</h3>
+                    <ul class="list-disc list-inside space-y-2 text-gray-800">
+                        <li>Organize os alunos em grupos pré-definidos.</li>
+                        <li>Cada 2 ou 3 monitores ficarão responsáveis por um grupo.</li>
+                        <li>Entregue aos professores ou responsáveis o cronograma de visitação.</li>
+                    </ul>
+                </div>
+
+                <!-- Etapa 5: Visita Guiada -->
+                <div class="p-6">
+                    <h3 class="text-2xl font-semibold text-destaque mb-3">5. Visita Guiada (Condução)</h3>
+                    <ul class="list-disc list-inside space-y-2 text-gray-800">
+                        <li>Conduza os visitantes pelos laboratórios e demais espaços.</li>
+                        <li><strong class="text-red-600">Seja ético:</strong> Durante a circulação, evite falas aleatórias. Não faça falas negativas sobre a Instituição, aulas ou servidores.</li>
+                        <li>Apresente cada laboratório de forma simples. Se o Técnico for falar, apenas faça uma breve introdução e apresente-o.</li>
+                        <li>Incentive perguntas, mas mantenha a ordem e o respeito pelo ambiente.</li>
+                        <li>Esteja atento à segurança, evitando que toquem em equipamentos sem orientação.</li>
+                    </ul>
+                </div>
+
+                <!-- Etapa 6: Encerramento -->
+                <div class="p-6">
+                    <h3 class="text-2xl font-semibold text-destaque mb-3">6. Encerramento</h3>
+                    <ul class="list-disc list-inside space-y-2 text-gray-800">
+                        <li>Leve o grupo de volta ao ponto combinado.</li>
+                        <li>Certifique-se de que todos os visitantes foram acompanhados.</li>
+                        <li>Agradeça a presença de todos.</li>
+                        <li><strong>Foto:</strong> Peça autorização aos responsáveis para registrar uma foto com o grupo.</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+        
+        <!-- Seção 2: Oficinas -->
+        <!-- EDIÇÃO: Adicionado bg-white/95 e backdrop-blur-sm -->
+        <section class="bg-white/95 backdrop-blur-sm rounded-lg shadow-xl mb-12 overflow-hidden">
+            <!-- Cabeçalho da Seção -->
+            <div class="header-oficinas p-6">
+                <h2 class="text-3xl font-bold text-white">Orientações para Monitores de Oficinas</h2>
+            </div>
+
+            <!-- Objetivo -->
+            <div class="p-6 border-b border-gray-200">
+                <p class="text-lg italic text-gray-700">
+                    <strong>Objetivo:</strong> Receber os estudantes que participarão das oficinas, orientar sobre a dinâmica e organizar listas de presença.
+                </p>
+            </div>
+
+            <!-- Etapas -->
+            <div class="divide-y divide-gray-200">
+                <!-- Etapa 1: Preparação -->
+                <div class="p-6">
+                    <h3 class="text-2xl font-semibold text-destaque mb-3">1. Preparação (Antes da Chegada)</h3>
+                    <ul class="list-disc list-inside space-y-2 text-gray-800">
+                        <li>Tenha listas de presença prontas, canetas, crachás ou etiquetas.</li>
+                        <li>Conheça o local da oficina (nº da sala), verifique a identificação, o número de participantes e os horários.</li>
+                    </ul>
+                </div>
+
+                <!-- Etapa 2: Recepção -->
+                <div class="p-6">
+                    <h3 class="text-2xl font-semibold text-destaque mb-3">2. Recepção</h3>
+                    <ul class="list-disc list-inside space-y-2 text-gray-800">
+                        <li>Cumprimente cada estudante com cordialidade.</li>
+                        <li>Explique rapidamente a oficina: tema, objetivos e duração.</li>
+                        <li>Oriente sobre segurança e normas de conduta.</li>
+                        <li>Solicite que preencham a <strong>lista de presença</strong> (nome completo, escola, turma).</li>
+                    </ul>
+                </div>
+
+                <!-- Etapa 3: Encerramento -->
+                <div class="p-6">
+                    <h3 class="text-2xl font-semibold text-destaque mb-3">3. Encerramento</h3>
+                    <ul class="list-disc list-inside space-y-2 text-gray-800">
+                        <li>Ao final, acompanhe os estudantes para o local de encontro combinado.</li>
+                        <li>Confirme a lista de presença final e entregue ao responsável da Comissão da SNCT.</li>
+                        <li>Agradeça a participação dos estudantes.</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- Seção 3: Dicas Rápidas -->
+        <section class="mb-12">
+            <!-- Cabeçalho da Seção -->
+            <div class="header-dicas p-6 rounded-t-lg">
+                <h2 class="text-3xl font-bold text-gray-900">Dicas Rápidas para os Monitores</h2>
+            </div>
+            
+            <!-- Grid de Dicas -->
+            <!-- EDIÇÃO: Adicionado bg-white/95 e backdrop-blur-sm -->
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 p-6 bg-white/95 backdrop-blur-sm rounded-b-lg shadow-xl">
+                
+                <!-- Dica 1 -->
+                <!-- EDIÇÃO: Trocado bg-gray-100 para bg-gray-50/90 -->
+                <div class="bg-gray-50/90 p-5 rounded-lg flex items-center space-x-4 shadow-sm">
+                    <svg class="w-8 h-8 flex-shrink-0" style="color: var(--snct-pink);" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14.828 14.828a4 4 0 01-5.656 0M9 10h.01M15 10h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z"></path></svg>
+                    <p class="text-lg font-semibold text-gray-800">Seja cordial e atento.</p>
+                </div>
+                
+                <!-- Dica 2 -->
+                <!-- EDIÇÃO: Trocado bg-gray-100 para bg-gray-50/90 -->
+                <div class="bg-gray-50/90 p-5 rounded-lg flex items-center space-x-4 shadow-sm">
+                    <svg class="w-8 h-8 flex-shrink-0" style="color: var(--snct-green);" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"></path></svg>
+                    <p class="text-lg font-semibold text-gray-800">Mantenha o grupo junto e no horário.</p>
+                </div>
+
+                <!-- Dica 3 -->
+                <!-- EDIÇÃO: Trocado bg-gray-100 para bg-gray-50/90 -->
+                <div class="bg-gray-50/90 p-5 rounded-lg flex items-center space-x-4 shadow-sm">
+                    <svg class="w-8 h-8 flex-shrink-0" style="color: var(--snct-blue-dark);" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 12h.01M12 12h.01M16 12h.01M21 12c0 4.418-4.03 8-9 8a9.863 9.863 0 01-4.255-.949L3 20l1.395-3.72C3.512 15.042 3 13.574 3 12c0-4.418 4.03-8 9-8s9 3.582 9 8z"></path></svg>
+                    <p class="text-lg font-semibold text-gray-800">Responda dúvidas de forma clara e breve.</p>
+                </div>
+
+                <!-- Dica 4 -->
+                <!-- EDIÇÃO: Trocado bg-gray-100 para bg-gray-50/90 -->
+                <div class="bg-gray-50/90 p-5 rounded-lg flex items-center space-x-4 shadow-sm">
+                    <svg class="w-8 h-8 flex-shrink-0 text-red-600" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 9v2m0 4h.01m-6.938 4h13.856c1.54 0 2.502-1.667 1.732-3L13.732 4c-.77-1.333-2.694-1.333-3.464 0L3.34 16c-.77 1.333.192 3 1.732 3z"></path></svg>
+                    <p class="text-lg font-semibold text-gray-800">Segurança sempre em primeiro lugar.</p>
+                </div>
+
+                <!-- Dica 5 -->
+                <!-- EDIÇÃO: Trocado bg-gray-100 para bg-gray-50/90 -->
+                <div class="bg-gray-50/90 p-5 rounded-lg flex items-center space-x-4 shadow-sm">
+                    <svg class="w-8 h-8 flex-shrink-0" style="color: var(--snct-pink);" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"></path></svg>
+                    <p class="text-lg font-semibold text-gray-800">Listas de presença são obrigatórias.</p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Rodapé -->
+    <footer class="mt-16 py-8 px-4" style="background-color: #1f2937;"> <!-- bg-gray-800 -->
+        <p class="text-center text-gray-300">
+            <strong>22ª Semana Nacional de Ciência & Tecnologia</strong>
+        </p>
+        <p class="text-center text-gray-400 text-sm mt-1">
+            IFSC Câmpus Canoinhas | 20 a 26 de Outubro de 2025
+        </p>
+    </footer>
+
+</body>
+</html>
+
+
